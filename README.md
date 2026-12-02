@@ -39,11 +39,7 @@ I build LLM applications, RAG assistants, automation pipelines and machine-learn
 
 LLMs · RAG · Voice AI
 
-\<picture>
-&#x20; \<source media="(prefers-color-scheme: dark)" srcset="assets/decorations/label-interests-dark.svg">
-&#x20; \<source media="(prefers-color-scheme: light)" srcset="assets/decorations/label-interests-light.svg">
-&#x20; \<img src="assets/decorations/label-interests-dark.svg" alt="Interests">
-\</picture>
+\<picture>   \<source media="(prefers-color-scheme: dark)" srcset="assets/decorations/label-interests-dark.svg">   \<source media="(prefers-color-scheme: light)" srcset="assets/decorations/label-interests-light.svg">   \<img src="assets/decorations/label-interests-dark.svg" alt="Interests"> \</picture>
 
 Agentic AI · ML · Computer Vision
 
@@ -63,9 +59,7 @@ Agentic AI · ML · Computer Vision
 
 ## Capabilities
 
-\<table>
-\<tr>
-\<td width="50%" valign="top">
+\<table> \<tr> \<td width="50%" valign="top">
 
 ### Machine Learning & AI
 
@@ -74,8 +68,7 @@ Agentic AI · ML · Computer Vision
 - Computer Vision
 - Model Training & Evaluation
 
-\</td>
-\<td width="50%" valign="top">
+\</td> \<td width="50%" valign="top">
 
 ### LLM Applications
 
@@ -84,10 +77,7 @@ Agentic AI · ML · Computer Vision
 - Vector Databases
 - Conversational AI
 
-\</td>
-\</tr>
-\<tr>
-\<td width="50%" valign="top">
+\</td> \</tr> \<tr> \<td width="50%" valign="top">
 
 ### AI Automation
 
@@ -114,29 +104,13 @@ Agentic AI · ML · Computer Vision
 
 ## Tech Stack
 
-\<picture>
-&#x20; \<source media="(prefers-color-scheme: dark)" srcset="assets/stack/stack-languages-dark.svg">
-&#x20; \<source media="(prefers-color-scheme: light)" srcset="assets/stack/stack-languages-light.svg">
-&#x20; \<img src="assets/stack/stack-languages-dark.svg" alt="Languages and tools" width="100%">
-\</picture>
+\<picture>   \<source media="(prefers-color-scheme: dark)" srcset="assets/stack/stack-languages-dark.svg">   \<source media="(prefers-color-scheme: light)" srcset="assets/stack/stack-languages-light.svg">   \<img src="assets/stack/stack-languages-dark.svg" alt="Languages and tools" width="100%"> \</picture>
 
-\<picture>
-&#x20; \<source media="(prefers-color-scheme: dark)" srcset="assets/stack/stack-ai-dark.svg">
-&#x20; \<source media="(prefers-color-scheme: light)" srcset="assets/stack/stack-ai-light.svg">
-&#x20; \<img src="assets/stack/stack-ai-dark.svg" alt="AI and machine learning technologies" width="100%">
-\</picture>
+\<picture>   \<source media="(prefers-color-scheme: dark)" srcset="assets/stack/stack-ai-dark.svg">   \<source media="(prefers-color-scheme: light)" srcset="assets/stack/stack-ai-light.svg">   \<img src="assets/stack/stack-ai-dark.svg" alt="AI and machine learning technologies" width="100%"> \</picture>
 
-\<picture>
-&#x20; \<source media="(prefers-color-scheme: dark)" srcset="assets/stack/stack-backend-dark.svg">
-&#x20; \<source media="(prefers-color-scheme: light)" srcset="assets/stack/stack-backend-light.svg">
-&#x20; \<img src="assets/stack/stack-backend-dark.svg" alt="Backend and development tools" width="100%">
-\</picture>
+\<picture>   \<source media="(prefers-color-scheme: dark)" srcset="assets/stack/stack-backend-dark.svg">   \<source media="(prefers-color-scheme: light)" srcset="assets/stack/stack-backend-light.svg">   \<img src="assets/stack/stack-backend-dark.svg" alt="Backend and development tools" width="100%"> \</picture>
 
-\<picture>
-&#x20; \<source media="(prefers-color-scheme: dark)" srcset="assets/stack/stack-automation-dark.svg">
-&#x20; \<source media="(prefers-color-scheme: light)" srcset="assets/stack/stack-automation-light.svg">
-&#x20; \<img src="assets/stack/stack-automation-dark.svg" alt="Automation and integration tools" width="100%">
-\</picture>
+\<picture>   \<source media="(prefers-color-scheme: dark)" srcset="assets/stack/stack-automation-dark.svg">   \<source media="(prefers-color-scheme: light)" srcset="assets/stack/stack-automation-light.svg">   \<img src="assets/stack/stack-automation-dark.svg" alt="Automation and integration tools" width="100%"> \</picture>
 
 ---
 
@@ -193,11 +167,7 @@ I focus on building systems that are:
 
 \<div align="center">
 
-\<picture>
-&#x20; \<source media="(prefers-color-scheme: dark)" srcset="assets/banners/section-10-dark.svg">
-&#x20; \<source media="(prefers-color-scheme: light)" srcset="assets/banners/section-10-light.svg">
-&#x20; \<img src="assets/banners/section-10-dark.svg" alt="Connect" width="100%">
-\</picture>
+\<picture>   \<source media="(prefers-color-scheme: dark)" srcset="assets/banners/section-10-dark.svg">   \<source media="(prefers-color-scheme: light)" srcset="assets/banners/section-10-light.svg">   \<img src="assets/banners/section-10-dark.svg" alt="Connect" width="100%"> \</picture>
 
 \<a href="[https://www.linkedin.com/in/hamdulhaq/](https://www.linkedin.com/in/hamdulhaq/)">\<img src="[https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white](https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge\&logo=linkedin\&logoColor=white)" alt="LinkedIn">\</a>
 \<a href="[https://github.com/hamdulhaq27](https://github.com/hamdulhaq27)">\<img src="[https://img.shields.io/badge/GitHub-Follow-181717?style=for-the-badge&logo=github&logoColor=white](https://img.shields.io/badge/GitHub-Follow-181717?style=for-the-badge\&logo=github\&logoColor=white)" alt="GitHub">\</a>
