@@ -1,235 +1,211 @@
- <div align="center">
 
-<picture><source media="(prefers-color-scheme: dark)" srcset="assets/hero/hero-dark.svg"><source media="(prefers-color-scheme: light)" srcset="assets/hero/hero-light.svg"><img src="assets/hero/hero-dark.svg" alt="Hamd Ul Haq — AI Engineer" width="840"></picture>
 
-<br>
+\<div align="center">
 
-**AI undergraduate at FAST-NUCES Islamabad building LLM applications, RAG and voice assistants, AI automation systems, and deep-learning models.**
+\<picture>
+&#x20; \<source media="(prefers-color-scheme: dark)" srcset="assets/hero/hero-dark.svg">
+&#x20; \<source media="(prefers-color-scheme: light)" srcset="assets/hero/hero-light.svg">
+&#x20; \<img src="assets/hero/hero-dark.svg" alt="Hamd Ul Haq | AI Engineer" width="100%">
+\</picture>
 
-<br>
+\<br>
 
-<a href="https://linkedin.com/in/hamdulhaq/"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/buttons/linkedin-dark.svg"><source media="(prefers-color-scheme: light)" srcset="assets/buttons/linkedin-light.svg"><img src="assets/buttons/linkedin-dark.svg" alt="LinkedIn"></picture></a>&nbsp;
-<a href="https://github.com/hamdulhaq27"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/buttons/github-dark.svg"><source media="(prefers-color-scheme: light)" srcset="assets/buttons/github-light.svg"><img src="assets/buttons/github-dark.svg" alt="GitHub"></picture></a>
+\<a href="[https://hamdulhaq-portfolio.vercel.app/](https://hamdulhaq-portfolio.vercel.app/)">\<img src="[https://img.shields.io/badge/Portfolio-Visit-FF9E3B?style=for-the-badge&logo=vercel&logoColor=white](https://img.shields.io/badge/Portfolio-Visit-FF9E3B?style=for-the-badge\&logo=vercel\&logoColor=white)" alt="Portfolio">\</a>
+\<a href="[https://www.linkedin.com/in/hamdulhaq/](https://www.linkedin.com/in/hamdulhaq/)">\<img src="[https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white](https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge\&logo=linkedin\&logoColor=white)" alt="LinkedIn">\</a>
+\<a href="[https://github.com/hamdulhaq27](https://github.com/hamdulhaq27)">\<img src="[https://img.shields.io/badge/GitHub-Follow-181717?style=for-the-badge&logo=github&logoColor=white](https://img.shields.io/badge/GitHub-Follow-181717?style=for-the-badge\&logo=github\&logoColor=white)" alt="GitHub">\</a>
 
-</div>
+\</div>
 
-<br>
+---
 
-<picture><source media="(prefers-color-scheme: dark)" srcset="assets/decorations/section-02-dark.svg"><source media="(prefers-color-scheme: light)" srcset="assets/decorations/section-02-light.svg"><img src="assets/decorations/section-02-dark.svg" alt="02 — About: Practical AI, built end to end" width="840"></picture>
+## About
 
-<table>
-<tr>
-<td width="56%" valign="top">
+\<table>
+\<tr>
+\<td width="56%" valign="top">
 
-I'm Hamd, a third-year Artificial Intelligence undergraduate at **FAST-NUCES Islamabad**.
+I'm Hamd, an Artificial Intelligence undergraduate at **FAST-NUCES Islamabad**.
 
-I build AI-powered applications and automation systems, from local LLM assistants and RAG pipelines to deep-learning models and asynchronous data workflows.
+I build LLM applications, RAG assistants, automation pipelines and machine-learning systems, focusing on backend engineering, reliability and deployment.
 
-My focus is on practical engineering: structured data extraction, reliable APIs, task orchestration, evaluation and deployment.
+\</td>
+\<td width="44%" valign="top">
 
-</td>
-<td width="44%" valign="top">
+\<picture>
+&#x20; \<source media="(prefers-color-scheme: dark)" srcset="assets/decorations/label-focus-dark.svg">
+&#x20; \<source media="(prefers-color-scheme: light)" srcset="assets/decorations/label-focus-light.svg">
+&#x20; \<img src="assets/decorations/label-focus-dark.svg" alt="Focus">
+\</picture>
 
-<picture><source media="(prefers-color-scheme: dark)" srcset="assets/decorations/label-focus-dark.svg"><source media="(prefers-color-scheme: light)" srcset="assets/decorations/label-focus-light.svg"><img src="assets/decorations/label-focus-dark.svg" alt="Focus"></picture><br>
-LLM applications, RAG and voice assistants
+LLMs · RAG · Voice AI
 
-<picture><source media="(prefers-color-scheme: dark)" srcset="assets/decorations/label-interests-dark.svg"><source media="(prefers-color-scheme: light)" srcset="assets/decorations/label-interests-light.svg"><img src="assets/decorations/label-interests-dark.svg" alt="Interests"></picture><br>
-Agentic AI, ML and computer vision
+\<picture>
+&#x20; \<source media="(prefers-color-scheme: dark)" srcset="assets/decorations/label-interests-dark.svg">
+&#x20; \<source media="(prefers-color-scheme: light)" srcset="assets/decorations/label-interests-light.svg">
+&#x20; \<img src="assets/decorations/label-interests-dark.svg" alt="Interests">
+\</picture>
 
-<picture><source media="(prefers-color-scheme: dark)" srcset="assets/decorations/label-approach-dark.svg"><source media="(prefers-color-scheme: light)" srcset="assets/decorations/label-approach-light.svg"><img src="assets/decorations/label-approach-dark.svg" alt="Approach"></picture><br>
-Data → Models → APIs → Deployment
+Agentic AI · ML · Computer Vision
 
-<picture><source media="(prefers-color-scheme: dark)" srcset="assets/decorations/label-domains-dark.svg"><source media="(prefers-color-scheme: light)" srcset="assets/decorations/label-domains-light.svg"><img src="assets/decorations/label-domains-dark.svg" alt="Domains"></picture><br>
-NLP · Deep Learning · Automation · MLOps
+\</td>
+\</tr>
+\</table>
 
-</td>
-</tr>
-</table>
+## Professional Journey
 
-<br>
+\<picture>
+&#x20; \<source media="(prefers-color-scheme: dark)" srcset="assets/timeline/journey-dark.svg">
+&#x20; \<source media="(prefers-color-scheme: light)" srcset="assets/timeline/journey-light.svg">
+&#x20; \<img src="assets/timeline/journey-dark.svg" alt="2023–Present: BS Artificial Intelligence, FAST-NUCES. Projects: CNN-Attention-GRU IDS, Conversational AI, Lead Scraping and Automation." width="840">
+\</picture>
 
-<picture><source media="(prefers-color-scheme: dark)" srcset="assets/decorations/section-03-dark.svg"><source media="(prefers-color-scheme: light)" srcset="assets/decorations/section-03-light.svg"><img src="assets/decorations/section-03-dark.svg" alt="03 — Journey: Professional journey" width="840"></picture>
+---
 
-<picture><source media="(prefers-color-scheme: dark)" srcset="assets/timeline/journey-dark.svg"><source media="(prefers-color-scheme: light)" srcset="assets/timeline/journey-light.svg"><img src="assets/timeline/journey-dark.svg" alt="Professional journey: 2023–Present BS Artificial Intelligence at FAST-NUCES. Deep Learning: CNN-Attention-GRU IDS. LLM Systems: Conversational Reservation Assistant. ML and Automation: Lead Intelligence and Outreach. Current Focus: Agentic AI and Applied LLM Systems." width="840"></picture>
+## Capabilities
 
-<br>
+\<table>
+\<tr>
+\<td width="50%" valign="top">
 
-<picture><source media="(prefers-color-scheme: dark)" srcset="assets/decorations/section-04-dark.svg"><source media="(prefers-color-scheme: light)" srcset="assets/decorations/section-04-light.svg"><img src="assets/decorations/section-04-dark.svg" alt="04 — Capabilities: What I build" width="840"></picture>
+### Machine Learning & AI
 
-<table>
-<tr>
-<td width="50%" valign="top">
+- Machine Learning
+- Deep Learning
+- Computer Vision
+- Model Training & Evaluation
 
-<picture><source media="(prefers-color-scheme: dark)" srcset="assets/capabilities/ml-dark.svg"><source media="(prefers-color-scheme: light)" srcset="assets/capabilities/ml-light.svg"><img src="assets/capabilities/ml-dark.svg" alt="01 AI and ML — Models that predict and detect" width="400"></picture>
+\</td>
+\<td width="50%" valign="top">
 
-Deep-learning and classical ML models for intrusion detection, classification, segmentation and prediction.
+### LLM Applications
 
-<code>TensorFlow</code> <code>PyTorch</code> <code>scikit-learn</code> <code>SHAP</code>
+- Retrieval-Augmented Generation
+- LLM Integration
+- Vector Databases
+- Conversational AI
 
-</td>
-<td width="50%" valign="top">
+\</td>
+\</tr>
+\<tr>
+\<td width="50%" valign="top">
 
-<picture><source media="(prefers-color-scheme: dark)" srcset="assets/capabilities/llm-dark.svg"><source media="(prefers-color-scheme: light)" srcset="assets/capabilities/llm-light.svg"><img src="assets/capabilities/llm-dark.svg" alt="02 LLM apps — Assistants, RAG and tool use" width="400"></picture>
+### AI Automation
 
-LLM assistants with conversational state, retrieval, tool calling, local inference and voice interfaces.
+- n8n & Make.com
+- AI Workflow Automation
+- Tool Calling & API Integration
+- Voice AI Applications
 
-<code>Ollama</code> <code>Qwen</code> <code>Chroma</code> <code>LangChain</code>
+\</td>
+\<td width="50%" valign="top">
 
-</td>
-</tr>
-<tr>
-<td width="50%" valign="top">
+### Backend Development
 
-<picture><source media="(prefers-color-scheme: dark)" srcset="assets/capabilities/automation-dark.svg"><source media="(prefers-color-scheme: light)" srcset="assets/capabilities/automation-light.svg"><img src="assets/capabilities/automation-dark.svg" alt="03 Automation — Pipelines that run themselves" width="400"></picture>
+- Python & FastAPI
+- REST APIs
+- Data Pipelines
+- Web Scraping
 
-Scheduled and queue-based workflows for scraping, enrichment, data processing and outreach.
+\</td>
+\</tr>
+\</table>
 
-<code>Celery</code> <code>Redis</code> <code>Apify</code> <code>GitHub Actions</code>
+---
 
-</td>
-<td width="50%" valign="top">
+## Tech Stack
 
-<picture><source media="(prefers-color-scheme: dark)" srcset="assets/capabilities/backend-dark.svg"><source media="(prefers-color-scheme: light)" srcset="assets/capabilities/backend-light.svg"><img src="assets/capabilities/backend-dark.svg" alt="04 Backend — APIs, queues and streaming" width="400"></picture>
+\<picture>
+&#x20; \<source media="(prefers-color-scheme: dark)" srcset="assets/stack/stack-languages-dark.svg">
+&#x20; \<source media="(prefers-color-scheme: light)" srcset="assets/stack/stack-languages-light.svg">
+&#x20; \<img src="assets/stack/stack-languages-dark.svg" alt="Languages and tools" width="100%">
+\</picture>
 
-Backend services with REST APIs, asynchronous workers, WebSocket streaming and database integrations.
+\<picture>
+&#x20; \<source media="(prefers-color-scheme: dark)" srcset="assets/stack/stack-ai-dark.svg">
+&#x20; \<source media="(prefers-color-scheme: light)" srcset="assets/stack/stack-ai-light.svg">
+&#x20; \<img src="assets/stack/stack-ai-dark.svg" alt="AI and machine learning technologies" width="100%">
+\</picture>
 
-<code>Python</code> <code>FastAPI</code> <code>Docker</code> <code>WebSockets</code>
+\<picture>
+&#x20; \<source media="(prefers-color-scheme: dark)" srcset="assets/stack/stack-backend-dark.svg">
+&#x20; \<source media="(prefers-color-scheme: light)" srcset="assets/stack/stack-backend-light.svg">
+&#x20; \<img src="assets/stack/stack-backend-dark.svg" alt="Backend and development tools" width="100%">
+\</picture>
 
-</td>
-</tr>
-</table>
+\<picture>
+&#x20; \<source media="(prefers-color-scheme: dark)" srcset="assets/stack/stack-automation-dark.svg">
+&#x20; \<source media="(prefers-color-scheme: light)" srcset="assets/stack/stack-automation-light.svg">
+&#x20; \<img src="assets/stack/stack-automation-dark.svg" alt="Automation and integration tools" width="100%">
+\</picture>
 
-<br>
+---
 
-<picture><source media="(prefers-color-scheme: dark)" srcset="assets/decorations/section-05-dark.svg"><source media="(prefers-color-scheme: light)" srcset="assets/decorations/section-05-light.svg"><img src="assets/decorations/section-05-dark.svg" alt="05 — Stack: Tech stack" width="840"></picture>
+## Featured Projects
 
-<picture><source media="(prefers-color-scheme: dark)" srcset="assets/stack/01-languages-dark.svg"><source media="(prefers-color-scheme: light)" srcset="assets/stack/01-languages-light.svg"><img src="assets/stack/01-languages-dark.svg" alt="Languages: Python, TypeScript, JavaScript, C++, C#" width="840"></picture>
-<picture><source media="(prefers-color-scheme: dark)" srcset="assets/stack/02-ai-dark.svg"><source media="(prefers-color-scheme: light)" srcset="assets/stack/02-ai-light.svg"><img src="assets/stack/02-ai-dark.svg" alt="AI and LLMs: PyTorch, TensorFlow, scikit-learn, Hugging Face, LangChain, Ollama, Qwen, Chroma, OpenCV" width="840"></picture>
-<picture><source media="(prefers-color-scheme: dark)" srcset="assets/stack/04-backend-dark.svg"><source media="(prefers-color-scheme: light)" srcset="assets/stack/04-backend-light.svg"><img src="assets/stack/04-backend-dark.svg" alt="Backend: FastAPI, REST, WebSockets, Celery, Redis, SQLite" width="840"></picture>
-<picture><source media="(prefers-color-scheme: dark)" srcset="assets/stack/07-frontend-dark.svg"><source media="(prefers-color-scheme: light)" srcset="assets/stack/07-frontend-light.svg"><img src="assets/stack/07-frontend-dark.svg" alt="Tools: Docker, Git, React, Vite, Tailwind, Selenium, Apify, GitHub Actions, Vercel, Render" width="840"></picture>
+### 01. Lead Scraping & Outreach Automation
 
-<br>
+An automated lead-generation workflow for collecting business prospects, enriching company information and preparing outreach data.
 
-<picture><source media="(prefers-color-scheme: dark)" srcset="assets/decorations/section-06-dark.svg"><source media="(prefers-color-scheme: light)" srcset="assets/decorations/section-06-light.svg"><img src="assets/decorations/section-06-dark.svg" alt="06 — Projects: Featured projects" width="840"></picture>
+**Technologies:** Python · FastAPI · Celery · Redis · Apify · Google Sheets
 
-### Lead Scraping & Outreach Automation
+### 02. Conversational Reservation Assistant
 
-<sub><b>AI AUTOMATION · DATA PIPELINE</b></sub>
+A conversational AI system that handles reservation requests through a structured workflow, with language-model responses and voice capabilities.
 
-<picture><source media="(prefers-color-scheme: dark)" srcset="assets/projects/lead-scraping-dark.svg"><source media="(prefers-color-scheme: light)" srcset="assets/projects/lead-scraping-light.svg"><img src="assets/projects/lead-scraping-dark.svg" alt="Lead scraping architecture: browser → FastAPI → Redis → Celery → Google Sheets, with enrichment and scheduled outreach." width="840"></picture>
+**Technologies:** Python · FastAPI · Ollama · Qwen · Faster-Whisper · Piper · ChromaDB
 
-Automated B2B lead generation from Google Maps, with website and social enrichment, cleaning, deduplication and scheduled email campaigns.
+### 03. CNN-Attention-GRU Intrusion Detection System
 
-- **Async processing:** FastAPI enqueues jobs; Celery and Redis handle background tasks.
-- **Five-stage pipeline:** Scraping, enrichment, cleaning and Sheets sync, with failed stages blocking partial output.
-- **Data quality:** E.164 phone normalization, email classification and `place_id` deduplication.
-- **Scheduled outreach:** Staggered email delivery with per-lead status tracking to prevent duplicate sends.
+An IoMT intrusion detection system that combines convolutional layers, multi-head attention and GRU networks to classify network traffic and detect malicious activity.
 
-<code>Python</code> <code>FastAPI</code> <code>Celery</code> <code>Redis</code> <code>Apify</code> <code>Google Sheets API</code> <code>Docker</code>
+**Technologies:** Python · PyTorch · FastAPI · PostgreSQL · React · Machine Learning
 
-<a href="https://github.com/hamdulhaq27/Leads-Scraping-and-Outreach-Automation"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/buttons/repo-dark.svg"><source media="(prefers-color-scheme: light)" srcset="assets/buttons/repo-light.svg"><img src="assets/buttons/repo-dark.svg" alt="Repository"></picture></a>
+---
 
-<picture><source media="(prefers-color-scheme: dark)" srcset="assets/decorations/divider-dark.svg"><source media="(prefers-color-scheme: light)" srcset="assets/decorations/divider-light.svg"><img src="assets/decorations/divider-dark.svg" alt="divider" width="840"></picture>
+## GitHub Analytics
 
-### Conversational Reservation Assistant
+\<div align="center">
 
-<sub><b>LLM · RAG · VOICE AI</b></sub>
+\<img src="[https://github-readme-stats.vercel.app/api?username=hamdulhaq27&show_icons=true&hide_border=true&theme=transparent](https://github-readme-stats.vercel.app/api?username=hamdulhaq27\&show_icons=true\&hide_border=true\&theme=transparent)" height="165" alt="GitHub statistics">
 
-<picture><source media="(prefers-color-scheme: dark)" srcset="assets/projects/la-bella-tavola-dark.svg"><source media="(prefers-color-scheme: light)" srcset="assets/projects/la-bella-tavola-light.svg"><img src="assets/projects/la-bella-tavola-dark.svg" alt="Local conversational assistant architecture with speech recognition, slot extraction, Qwen, Chroma RAG, tools and speech synthesis." width="840"></picture>
+\<img src="[https://github-readme-streak-stats.herokuapp.com/?user=hamdulhaq27&hide_border=true&theme=transparent](https://github-readme-streak-stats.herokuapp.com/?user=hamdulhaq27\&hide_border=true\&theme=transparent)" height="165" alt="GitHub contribution streak">
 
-A fully local restaurant assistant for reservations, modifications, cancellations and customer queries through text and voice.
+\<img src="[https://github-readme-stats.vercel.app/api/top-langs/?username=hamdulhaq27&layout=compact&hide_border=true&theme=transparent](https://github-readme-stats.vercel.app/api/top-langs/?username=hamdulhaq27\&layout=compact\&hide_border=true\&theme=transparent)" height="165" alt="Most used languages">
 
-- **Conversation control:** Regex extraction, intent detection and a finite-state machine manage booking details.
-- **Local LLM:** Qwen via Ollama with stage-specific prompts and streamed responses.
-- **Voice:** Faster-Whisper speech recognition and Piper TTS.
-- **RAG and evaluation:** Chroma retrieval, CRM and SQLite tools, plus accuracy, retrieval and latency metrics.
+\</div>
 
-<code>Python</code> <code>FastAPI</code> <code>WebSockets</code> <code>Ollama</code> <code>Qwen</code> <code>Chroma</code> <code>Faster-Whisper</code> <code>Piper</code> <code>React</code>
+---
 
-<a href="https://github.com/hamdulhaq27/Conversational-AI"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/buttons/repo-dark.svg"><source media="(prefers-color-scheme: light)" srcset="assets/buttons/repo-light.svg"><img src="assets/buttons/repo-dark.svg" alt="Repository"></picture></a>
+## Engineering Approach
 
-<picture><source media="(prefers-color-scheme: dark)" srcset="assets/decorations/divider-dark.svg"><source media="(prefers-color-scheme: light)" srcset="assets/decorations/divider-light.svg"><img src="assets/decorations/divider-dark.svg" alt="divider" width="840"></picture>
+\<picture>   \<source media="(prefers-color-scheme: dark)" srcset="assets/decorations/engineering-process-dark.svg">   \<source media="(prefers-color-scheme: light)" srcset="assets/decorations/engineering-process-light.svg">   \<img src="assets/decorations/engineering-process-dark.svg" alt="Engineering process" width="100%"> \</picture>
 
-### CNN-Attention-GRU Intrusion Detection
+I focus on building systems that are:
 
-<sub><b>DEEP LEARNING · SECURITY</b></sub>
+- **Practical:** Designed around real workflows and use cases.
+- **Reliable:** Tested, monitored and built with failure handling in mind.
+- **Maintainable:** Structured for future changes and integration.
+- **Deployable:** Built with APIs, backend services and production requirements in mind.
 
-<picture><source media="(prefers-color-scheme: dark)" srcset="assets/projects/xdl-ids-dark.svg"><source media="(prefers-color-scheme: light)" srcset="assets/projects/xdl-ids-light.svg"><img src="assets/projects/xdl-ids-dark.svg" alt="CNN-Attention-GRU model architecture for CAN bus intrusion detection." width="840"></picture>
+---
 
-An enhanced CNN-GRU intrusion detector with multi-head self-attention, evaluated on CICIoV2024 and Car Hacking datasets.
+## Connect
 
-- **Architecture:** Conv1D → Multi-head Attention → GRU → Dense.
-- **Dataset integration:** Unified CAN-bus features and attack labels across both datasets.
-- **Training:** Mixed precision and XLA optimization on Colab T4.
-- **Results:** 93–94% binary and approximately 75% multiclass accuracy on the merged dataset.
+\<div align="center">
 
-<code>Python</code> <code>TensorFlow</code> <code>Keras</code> <code>scikit-learn</code> <code>SHAP</code>
+\<picture>
+&#x20; \<source media="(prefers-color-scheme: dark)" srcset="assets/banners/section-10-dark.svg">
+&#x20; \<source media="(prefers-color-scheme: light)" srcset="assets/banners/section-10-light.svg">
+&#x20; \<img src="assets/banners/section-10-dark.svg" alt="Connect" width="100%">
+\</picture>
 
-<a href="https://github.com/hamdulhaq27/CNN-GRU-IDS-Reproduction"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/buttons/repo-dark.svg"><source media="(prefers-color-scheme: light)" srcset="assets/buttons/repo-light.svg"><img src="assets/buttons/repo-dark.svg" alt="Repository"></picture></a>
+\<a href="[https://www.linkedin.com/in/hamdulhaq/](https://www.linkedin.com/in/hamdulhaq/)">\<img src="[https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white](https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge\&logo=linkedin\&logoColor=white)" alt="LinkedIn">\</a>
+\<a href="[https://github.com/hamdulhaq27](https://github.com/hamdulhaq27)">\<img src="[https://img.shields.io/badge/GitHub-Follow-181717?style=for-the-badge&logo=github&logoColor=white](https://img.shields.io/badge/GitHub-Follow-181717?style=for-the-badge\&logo=github\&logoColor=white)" alt="GitHub">\</a>
+\<a href="[https://hamdulhaq-portfolio.vercel.app/](https://hamdulhaq-portfolio.vercel.app/)">\<img src="[https://img.shields.io/badge/Portfolio-Visit-FF9E3B?style=for-the-badge&logo=vercel&logoColor=white](https://img.shields.io/badge/Portfolio-Visit-FF9E3B?style=for-the-badge\&logo=vercel\&logoColor=white)" alt="Portfolio">\</a>
 
-<br>
+\<br>\<br>
 
-<picture><source media="(prefers-color-scheme: dark)" srcset="assets/decorations/section-07-dark.svg"><source media="(prefers-color-scheme: light)" srcset="assets/decorations/section-07-light.svg"><img src="assets/decorations/section-07-dark.svg" alt="07 — Analytics: GitHub analytics" width="840"></picture>
+**Building AI That Ships.**
 
-<picture><source media="(prefers-color-scheme: dark)" srcset="assets/analytics/languages-dark.svg"><source media="(prefers-color-scheme: light)" srcset="assets/analytics/languages-light.svg"><img src="assets/analytics/languages-dark.svg" alt="Most used programming languages across public repositories." width="840"></picture>
+\</div>
 
-<div align="center">
-
-<picture><source media="(prefers-color-scheme: dark)" srcset="https://streak-stats.demolab.com/?user=hamdulhaq27&amp;background=0B0E14&amp;border=232C38&amp;stroke=232C38&amp;ring=3B82F6&amp;fire=38BDD8&amp;currStreakNum=E6EAF0&amp;sideNums=E6EAF0&amp;currStreakLabel=3B82F6&amp;sideLabels=8A94A6&amp;dates=8A94A6&amp;border_radius=12&amp;date_format=M+j%5B%2C+Y%5D"><source media="(prefers-color-scheme: light)" srcset="https://streak-stats.demolab.com/?user=hamdulhaq27&amp;background=F7F9FC&amp;border=D8DFE9&amp;stroke=D8DFE9&amp;ring=2563EB&amp;fire=0E8FAD&amp;currStreakNum=0E1621&amp;sideNums=0E1621&amp;currStreakLabel=2563EB&amp;sideLabels=566173&amp;dates=566173&amp;border_radius=12&amp;date_format=M+j%5B%2C+Y%5D"><img src="https://streak-stats.demolab.com/?user=hamdulhaq27&amp;background=0B0E14&amp;border=232C38&amp;stroke=232C38&amp;ring=3B82F6&amp;fire=38BDD8&amp;currStreakNum=E6EAF0&amp;sideNums=E6EAF0&amp;currStreakLabel=3B82F6&amp;sideLabels=8A94A6&amp;dates=8A94A6&amp;border_radius=12&amp;date_format=M+j%5B%2C+Y%5D" alt="Contribution streak for hamdulhaq27"></picture>
-
-</div>
-
-<br>
-
-<picture><source media="(prefers-color-scheme: dark)" srcset="assets/decorations/section-08-dark.svg"><source media="(prefers-color-scheme: light)" srcset="assets/decorations/section-08-light.svg"><img src="assets/decorations/section-08-dark.svg" alt="08 — Process: Engineering process" width="840"></picture>
-
-<picture><source media="(prefers-color-scheme: dark)" srcset="assets/process/engineering-workflow-dark.svg"><source media="(prefers-color-scheme: light)" srcset="assets/process/engineering-workflow-light.svg"><img src="assets/process/engineering-workflow-dark.svg" alt="Engineering workflow: Understand → Architect → Build → Integrate → Test and Optimize → Deploy." width="840"></picture>
-
-<br>
-
-<picture><source media="(prefers-color-scheme: dark)" srcset="assets/decorations/section-09-dark.svg"><source media="(prefers-color-scheme: light)" srcset="assets/decorations/section-09-light.svg"><img src="assets/decorations/section-09-dark.svg" alt="09 — Focus: Currently exploring" width="840"></picture>
-
-<table>
-<tr>
-<td width="33%" valign="top">
-
-<picture><source media="(prefers-color-scheme: dark)" srcset="assets/focus/agentic-dark.svg"><source media="(prefers-color-scheme: light)" srcset="assets/focus/agentic-light.svg"><img src="assets/focus/agentic-dark.svg" alt="A — Agentic AI architectures" width="280"></picture>
-
-Agents that plan, use tools and recover from failures.
-
-</td>
-<td width="33%" valign="top">
-
-<picture><source media="(prefers-color-scheme: dark)" srcset="assets/focus/voice-dark.svg"><source media="(prefers-color-scheme: light)" srcset="assets/focus/voice-light.svg"><img src="assets/focus/voice-dark.svg" alt="B — Voice and conversational AI" width="280"></picture>
-
-Faster speech pipelines and reliable local LLM assistants.
-
-</td>
-<td width="33%" valign="top">
-
-<picture><source media="(prefers-color-scheme: dark)" srcset="assets/focus/mlops-dark.svg"><source media="(prefers-color-scheme: light)" srcset="assets/focus/mlops-light.svg"><img src="assets/focus/mlops-dark.svg" alt="C — MLOps and production ML" width="280"></picture>
-
-Model deployment, monitoring and automation.
-
-</td>
-</tr>
-</table>
-
-<br>
-
-<picture><source media="(prefers-color-scheme: dark)" srcset="assets/decorations/section-10-dark.svg"><source media="(prefers-color-scheme: light)" srcset="assets/decorations/section-10-light.svg"><img src="assets/decorations/section-10-dark.svg" alt="10 — Connect" width="840"></picture>
-
-<picture><source media="(prefers-color-scheme: dark)" srcset="assets/decorations/connect-dark.svg"><source media="(prefers-color-scheme: light)" srcset="assets/decorations/connect-light.svg"><img src="assets/decorations/connect-dark.svg" alt="Open to collaboration — applied AI, LLM systems and automation." width="840"></picture>
-
-<div align="center">
-
-<br>
-
-<a href="https://linkedin.com/in/hamdulhaq/"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/buttons/linkedin-dark.svg"><source media="(prefers-color-scheme: light)" srcset="assets/buttons/linkedin-light.svg"><img src="assets/buttons/linkedin-dark.svg" alt="LinkedIn"></picture></a>&nbsp;
-<a href="https://github.com/hamdulhaq27"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/buttons/github-dark.svg"><source media="(prefers-color-scheme: light)" srcset="assets/buttons/github-light.svg"><img src="assets/buttons/github-dark.svg" alt="GitHub"></picture></a>
-
-<br><br>
-
-<sub>Machine Learning · NLP · Computer Vision · MLOps · Agentic AI</sub>
-
-</div>
