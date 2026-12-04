@@ -424,14 +424,8 @@ def languages(th):
 
 
 def build_rest(both):
-    both(languages)
-    both(timeline)
     both(process)
     for i, (t, items) in enumerate(STACK, 1):
-        both(stack_row, i, t, items)
-    both(lead_scraper)
-    both(tavola)
-    both(xdl)
-    shot = os.path.join(os.path.dirname(os.path.abspath(__file__)), "zameen-dashboard.png")
-    both(zameen, shot)
+        if i in (1, 2, 4, 7):  # rows shown in the README
+            both(stack_row, i, t, items)
     both(connect)

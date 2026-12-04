@@ -118,14 +118,11 @@ def hero(th):
 # ---------------------------------------------------------- section headers
 SECTIONS = [
     ("02", "About", "Practical AI, built end to end"),
-    ("03", "Journey", "Professional journey"),
-    ("04", "Capabilities", "What I build"),
-    ("05", "Stack", "Tech stack"),
-    ("06", "Projects", "Featured projects"),
-    ("07", "Analytics", "GitHub analytics"),
-    ("08", "Process", "Engineering process"),
-    ("09", "Focus", "Currently exploring"),
-    ("10", "Connect", "Connect"),
+    ("03", "Capabilities", "What I build"),
+    ("04", "Stack", "Tech stack"),
+    ("05", "Projects", "Featured projects"),
+    ("06", "Process", "Engineering process"),
+    ("07", "Connect", "Connect"),
 ]
 
 
@@ -221,15 +218,9 @@ if __name__ == "__main__":
     both(hero)
     for n, l, t in SECTIONS:
         both(section_header, n, l, t)
-    for k, t in [("focus", "Focus"), ("interests", "Interests"), ("approach", "Approach"), ("domains", "Domains")]:
-        both(label_chip, k, t)
-    for name, num, label, title, ic in CAPS:
+    for name, num, label, title, ic in CAPS[:4]:  # cards shown in the README
         both(card_head, "capabilities", name, num, label, title, ic)
-    for name, num, label, title, ic in FOCUS:
-        both(focus_head, name, num, label, title, ic)
-    for name, label, ic in [("linkedin", "LinkedIn", "linkedin"), ("github", "GitHub", "github"),
-                            ("repo", "Repository", "code"), ("demo", "Live demo", "play")]:
+    for name, label, ic in [("linkedin", "LinkedIn", "linkedin"), ("github", "GitHub", "github")]:
         both(button, name, label, ic)
-    both(divider)
     build_rest(both)
     print("assets written to", A)
