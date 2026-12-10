@@ -38,8 +38,15 @@ Template macros: `[[pic:path|alt|width]]`, `[[btn:name|url|label]]`, `[[ext:key|
 ## Not included (by request)
 
 No GitHub Actions, no contribution snake, no GitHub analytics, no journey timeline,
-no "Currently exploring" section, no project illustrations, and no Process or Connect
-sections (their assets in `process/` and `decorations/section-06|07`, `connect` are kept but unused). Nothing in this repo needs secrets or extra
+no "Currently exploring" section and no project illustrations.
+
+## Animation
+
+All motion is SVG SMIL (no JS), so it plays on GitHub: the hero typewriter and graph pulse,
+section headers (title slide-in, accent glow sweep), capability cards (staggered icon pulse),
+tech-stack rows (highlight wave across tiles), the process diagram (stage-by-stage ripples),
+the Let's connect panel (cursor and pulsing node) and the buttons (arrow nudge). Every element
+also has a sensible static state for viewers that don't animate. Nothing in this repo needs secrets or extra
 repository permissions.
 
 ## Licences

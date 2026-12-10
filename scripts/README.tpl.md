@@ -88,7 +88,24 @@ REST APIs, async workers and WebSocket streaming.
 
 <br>
 
+[[pic:decorations/section-06|06 — Process: Engineering process|840]]
+
+[[pic:process/engineering-workflow|Engineering workflow: Understand → Architect → Build → Integrate → Test and Optimize → Deploy.|840]]
+
+<br>
+
+[[pic:decorations/section-07|07 — Let's connect|840]]
+
+[[pic:decorations/connect|Let's build something useful — open to collaboration on applied AI, LLM systems and automation.|840]]
+
 <div align="center">
+
+<br>
+
+[[btn:linkedin|https://linkedin.com/in/hamdulhaq/|LinkedIn]]&nbsp;
+[[btn:github|https://github.com/hamdulhaq27|GitHub]]
+
+<br><br>
 
 <sub>Machine Learning · NLP · Computer Vision · MLOps · Agentic AI</sub>
 

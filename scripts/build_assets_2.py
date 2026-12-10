@@ -115,6 +115,9 @@ def process(th):
     s.add(f'<circle r="3.2" fill="{s.c("cyan")}"><animateMotion dur="10s" repeatCount="indefinite" path="{flow}"/></circle>')
     for i, ((x, y), (name, desc)) in enumerate(zip(pos, STAGES)):
         s.add(f'<circle cx="{x}" cy="{y}" r="{r}" fill="{s.c("surface")}" stroke="{s.c("blue")}" stroke-width="1.8"/>')
+        s.add(f'<circle cx="{x}" cy="{y}" r="{r}" fill="none" stroke="{s.c("cyan")}" stroke-width="1.5" opacity="0">'
+              f'<animate attributeName="r" values="{r};{r + 12};{r + 12}" keyTimes="0;0.16;1" dur="10s" begin="{i * 10 / 6:.2f}s" repeatCount="indefinite"/>'
+              f'<animate attributeName="opacity" values="0.9;0;0" keyTimes="0;0.16;1" dur="10s" begin="{i * 10 / 6:.2f}s" repeatCount="indefinite"/></circle>')
         s.text(x, y + 6, f"{i + 1:02d}", fam="mono", size=16, weight=500, fill="blue", anchor="middle")
         s.text(x, y + r + 26, name.upper(), fam="mono", size=12.5, weight=500, fill="text", anchor="middle", ls=1.8)
         for j, ln in enumerate(wrap(desc, 214, "sans", 400, 13.5)):
@@ -144,12 +147,18 @@ def stack_row(th, idx, title, items):
             f"{title}: " + ", ".join(NAMES.get(i, SI.get(i, {}).get("title", i.strip("#"))) for i in items))
     s.rect(0.5, 0.5, W - 1, 117, rx=12, fill="bg", stroke="border")
     s.text(24, 34, f"{idx:02d}", fam="mono", size=11, weight=500, fill="blue", ls=2)
+    s.add(f'<rect x="24" y="92" width="6" height="6" rx="1.5" fill="{s.c("cyan")}">'
+          f'<animate attributeName="opacity" values="1;0.2;1" dur="2s" begin="{idx * 0.3:.1f}s" repeatCount="indefinite"/></rect>')
     for j, ln in enumerate(wrap(title, 150, "sans", 600, 15.5)):
         s.text(24, 58 + j * 20, ln, size=15.5, weight=600, ls=-0.2)
     s.line(190.5, 20, 190.5, 98, stroke="border")
     x = 214
-    for it in items:
+    n = len(items); D = 1.8 + n * 0.25
+    for k, it in enumerate(items):
         s.rect(x + .5, 18.5, 50, 50, rx=11, fill="surface", stroke="border")
+        s.add(f'<rect x="{x + .5}" y="18.5" width="50" height="50" rx="11" fill="{s.c("bluebg")}" stroke="{s.c("blue")}" stroke-width="1.3" opacity="0">'
+              f'<animate attributeName="opacity" values="0;1;0;0" keyTimes="0;{0.5 / D:.3f};{1.1 / D:.3f};1" dur="{D:.2f}s" '
+              f'begin="{idx * 0.4 + k * 0.25:.2f}s" repeatCount="indefinite"/></rect>')
         if it.startswith("#"):
             lab = it[1:]
             fs = 14 if len(lab) <= 2 else (12 if len(lab) <= 4 else 10.5)
@@ -364,6 +373,9 @@ def connect(th):
     panel(s)
     s.text(40, 52, "OPEN TO COLLABORATION", fam="mono", size=11, weight=500, fill="blue", ls=2.2)
     s.text(38, 100, "Let's build something useful.", size=32, weight=600, ls=-0.8)
+    cx_ = 38 + measure("Let's build something useful.", "sans", 600, 32, -0.8) + 8
+    s.add(f'<rect x="{cx_:.1f}" y="76" width="3" height="30" rx="1" fill="{s.c("blue")}">'
+          f'<animate attributeName="opacity" values="1;0" dur="1.05s" calcMode="discrete" repeatCount="indefinite"/></rect>')
     s.text(40, 134, "Collaborations and conversations about applied AI,", size=15, fill="muted")
     s.text(40, 156, "LLM systems and automation are always welcome.", size=15, fill="muted")
     s.text(40, 188, "FAST-NUCES · ISLAMABAD", fam="mono", size=10.5, fill="faint", ls=1.8)
@@ -375,6 +387,10 @@ def connect(th):
         last = i == len(pts) - 1
         s.rect(x - 5, y - 5, 10, 10, rx=2.5, fill="cyan" if last else "bg", stroke="cyan" if last else "blue", sw=1.5)
     s.add(f'<circle r="3" fill="{s.c("cyan")}"><animateMotion dur="5s" repeatCount="indefinite" path="{d}"/></circle>')
+    ex, ey = pts[-1]
+    s.add(f'<circle cx="{ex}" cy="{ey}" r="6" fill="none" stroke="{s.c("cyan")}" stroke-width="1.5">'
+          f'<animate attributeName="r" values="6;20" dur="2.4s" repeatCount="indefinite"/>'
+          f'<animate attributeName="opacity" values="0.9;0" dur="2.4s" repeatCount="indefinite"/></circle>')
     s.save(f"{A}/decorations/connect-{th}.svg")
 
 

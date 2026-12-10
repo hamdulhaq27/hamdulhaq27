@@ -122,7 +122,7 @@ SECTIONS = [
     ("04", "Stack", "Tech stack"),
     ("05", "Projects", "Featured projects"),
     ("06", "Process", "Engineering process"),
-    ("07", "Connect", "Connect"),
+    ("07", "Connect", "Let's connect"),
 ]
 
 
@@ -132,10 +132,18 @@ def section_header(th, num, label, title):
     x = measure(num, "mono", 500, 11.5, 2) + 12
     mono_label(s, x, 18, f"—  {label}", size=11.5, ls=2.2)
     s.text(W, 18, f"{num} / {len(SECTIONS) + 1:02d}", fam="mono", size=11, fill="faint", anchor="end", ls=1.5)
-    s.text(-1, 56, title, size=28, weight=600, ls=-0.5)
+    s.text(-1, 56, title, size=28, weight=600, ls=-0.5,
+           extra='><animate attributeName="opacity" values="0;1" dur="0.8s" fill="freeze"/'
+                 '><animateTransform attributeName="transform" type="translate" values="-10 0;0 0" dur="0.8s" fill="freeze"/')
     s.line(0, 76.5, W, 76.5, stroke="border")
-    s.line(0, 76, 56, 76, stroke="blue", sw=2)
-    s.rect(W - 5, 73, 5, 5, rx=1, fill="cyan")
+    s.defs.append(f'<linearGradient id="glow"><stop offset="0" stop-color="{s.c("cyan")}" stop-opacity="0"/>'
+                  f'<stop offset="0.5" stop-color="{s.c("cyan")}"/><stop offset="1" stop-color="{s.c("cyan")}" stop-opacity="0"/></linearGradient>')
+    s.add(f'<rect x="-120" y="75.5" width="120" height="2" fill="url(#glow)">'
+          f'<animate attributeName="x" values="-120;{W}" dur="5s" begin="0.9s" repeatCount="indefinite"/></rect>')
+    s.add(f'<rect x="0" y="75" width="56" height="2" fill="{s.c("blue")}">'
+          f'<animate attributeName="width" values="0;56" dur="0.9s" fill="freeze" calcMode="spline" keySplines="0.2 0.8 0.2 1" keyTimes="0;1"/></rect>')
+    s.add(f'<rect x="{W - 5}" y="73" width="5" height="5" rx="1" fill="{s.c("cyan")}">'
+          f'<animate attributeName="opacity" values="1;0.25;1" dur="2.4s" repeatCount="indefinite"/></rect>')
     s.save(f"{A}/decorations/section-{num}-{th}.svg")
 
 
@@ -152,13 +160,19 @@ def label_chip(th, name, txt):
 # ------------------------------------------------- capability / focus heads
 def card_head(th, folder, name, num, label, title, ic):
     s = SVG(400, 84, th, f"{num} — {title}", f"{label}: {title}")
+    off = (int(num) - 1) * 0.6
     s.rect(0.5, 0.5, 52, 52, rx=11, fill="surface", stroke="border")
-    s.add(icon(ic, 14.5, 14.5, 24, s.c("blue")))
+    s.add(f'<rect x="0.5" y="0.5" width="52" height="52" rx="11" fill="none" stroke="{s.c("blue")}" stroke-width="1.5" opacity="0">'
+          f'<animate attributeName="opacity" values="0;1;0;0" keyTimes="0;0.2;0.45;1" dur="4s" begin="{off}s" repeatCount="indefinite"/></rect>')
+    s.add(f'<g>{icon(ic, 14.5, 14.5, 24, s.c("blue"))}<animateTransform attributeName="transform" type="translate" '
+          f'values="0 0;0 -2;0 0;0 0" keyTimes="0;0.2;0.45;1" dur="4s" begin="{off}s" repeatCount="indefinite"/></g>')
     s.text(70, 19, num, fam="mono", size=11, weight=500, fill="cyan", ls=1.8)
     mono_label(s, 70 + measure(num, "mono", 500, 11, 1.8) + 10, 19, label, size=11, ls=1.8)
     s.text(69, 45, title, size=19, weight=600, ls=-0.3)
     s.line(0, 82.5, 400, 82.5, stroke="border")
-    s.line(0, 82, 32, 82, stroke="blue", sw=2)
+    s.add(f'<rect x="0" y="81" width="32" height="2" fill="{s.c("blue")}">'
+          f'<animate attributeName="width" values="32;120;32;32" keyTimes="0;0.25;0.5;1" dur="4s" begin="{off}s" '
+          f'calcMode="spline" keySplines="0.4 0 0.2 1;0.4 0 0.2 1;0 0 1 1" repeatCount="indefinite"/></rect>')
     s.save(f"{A}/{folder}/{name}-{th}.svg")
 
 
@@ -198,7 +212,8 @@ def button(th, name, label, ic):
     s.rect(0.5, 0.5, w, 41, rx=9, fill="surface", stroke="border")
     s.add(icon(ic, 14, 12, 18, s.c("blue")))
     s.text(42, 25.5, label.upper(), fam="mono", size=11.5, weight=500, fill="text", ls=1.6)
-    s.add(icon("arrow", w - 26, 15, 12, s.c("muted"), sw=1.6))
+    s.add(f'<g>{icon("arrow", w - 26, 15, 12, s.c("blue"), sw=1.6)}<animateTransform attributeName="transform" '
+          f'type="translate" values="0 0;3 -3;0 0" dur="1.8s" repeatCount="indefinite"/></g>')
     s.save(f"{A}/buttons/{name}-{th}.svg")
 
 
