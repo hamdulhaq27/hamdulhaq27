@@ -4,10 +4,6 @@
 
 <br>
 
-**AI undergraduate at FAST-NUCES Islamabad building LLM applications, RAG and voice assistants, AI automation systems, and deep-learning models.**
-
-<br>
-
 <a href="https://linkedin.com/in/hamdulhaq/"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/buttons/linkedin-dark.svg"><source media="(prefers-color-scheme: light)" srcset="assets/buttons/linkedin-light.svg"><img src="assets/buttons/linkedin-dark.svg" alt="LinkedIn"></picture></a>&nbsp;
 <a href="https://github.com/hamdulhaq27"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/buttons/github-dark.svg"><source media="(prefers-color-scheme: light)" srcset="assets/buttons/github-light.svg"><img src="assets/buttons/github-dark.svg" alt="GitHub"></picture></a>
 
