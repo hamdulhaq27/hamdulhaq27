@@ -32,7 +32,7 @@
 
 <picture><source media="(prefers-color-scheme: dark)" srcset="assets/capabilities/ml-dark.svg"><source media="(prefers-color-scheme: light)" srcset="assets/capabilities/ml-light.svg"><img src="assets/capabilities/ml-dark.svg" alt="01 AI and ML — Models that predict and detect" width="400"></picture>
 
-Deep-learning and classical ML models for intrusion detection, classification, segmentation and prediction.
+Deep learning and classical ML for detection, classification and prediction.
 
 <code>TensorFlow</code> <code>PyTorch</code> <code>scikit-learn</code> <code>SHAP</code>
 
@@ -41,7 +41,7 @@ Deep-learning and classical ML models for intrusion detection, classification, s
 
 <picture><source media="(prefers-color-scheme: dark)" srcset="assets/capabilities/llm-dark.svg"><source media="(prefers-color-scheme: light)" srcset="assets/capabilities/llm-light.svg"><img src="assets/capabilities/llm-dark.svg" alt="02 LLM apps — Assistants, RAG and tool use" width="400"></picture>
 
-LLM assistants with conversational state, retrieval, tool calling, local inference and voice interfaces.
+Assistants with retrieval, tool calling, local inference and voice.
 
 <code>Ollama</code> <code>Qwen</code> <code>Chroma</code> <code>LangChain</code>
 
@@ -52,7 +52,7 @@ LLM assistants with conversational state, retrieval, tool calling, local inferen
 
 <picture><source media="(prefers-color-scheme: dark)" srcset="assets/capabilities/automation-dark.svg"><source media="(prefers-color-scheme: light)" srcset="assets/capabilities/automation-light.svg"><img src="assets/capabilities/automation-dark.svg" alt="03 Automation — Pipelines that run themselves" width="400"></picture>
 
-Scheduled and queue-based workflows for scraping, enrichment, data processing and outreach.
+Scheduled, queue-based pipelines for scraping, enrichment and outreach.
 
 <code>Celery</code> <code>Redis</code> <code>Apify</code> <code>GitHub Actions</code>
 
@@ -61,7 +61,7 @@ Scheduled and queue-based workflows for scraping, enrichment, data processing an
 
 <picture><source media="(prefers-color-scheme: dark)" srcset="assets/capabilities/backend-dark.svg"><source media="(prefers-color-scheme: light)" srcset="assets/capabilities/backend-light.svg"><img src="assets/capabilities/backend-dark.svg" alt="04 Backend — APIs, queues and streaming" width="400"></picture>
 
-Backend services with REST APIs, asynchronous workers, WebSocket streaming and database integrations.
+REST APIs, async workers and WebSocket streaming.
 
 <code>Python</code> <code>FastAPI</code> <code>Docker</code> <code>WebSockets</code>
 
@@ -88,24 +88,7 @@ Backend services with REST APIs, asynchronous workers, WebSocket streaming and d
 
 <br>
 
-<picture><source media="(prefers-color-scheme: dark)" srcset="assets/decorations/section-06-dark.svg"><source media="(prefers-color-scheme: light)" srcset="assets/decorations/section-06-light.svg"><img src="assets/decorations/section-06-dark.svg" alt="06 — Process: Engineering process" width="840"></picture>
-
-<picture><source media="(prefers-color-scheme: dark)" srcset="assets/process/engineering-workflow-dark.svg"><source media="(prefers-color-scheme: light)" srcset="assets/process/engineering-workflow-light.svg"><img src="assets/process/engineering-workflow-dark.svg" alt="Engineering workflow: Understand → Architect → Build → Integrate → Test and Optimize → Deploy." width="840"></picture>
-
-<br>
-
-<picture><source media="(prefers-color-scheme: dark)" srcset="assets/decorations/section-07-dark.svg"><source media="(prefers-color-scheme: light)" srcset="assets/decorations/section-07-light.svg"><img src="assets/decorations/section-07-dark.svg" alt="07 — Connect" width="840"></picture>
-
-<picture><source media="(prefers-color-scheme: dark)" srcset="assets/decorations/connect-dark.svg"><source media="(prefers-color-scheme: light)" srcset="assets/decorations/connect-light.svg"><img src="assets/decorations/connect-dark.svg" alt="Open to collaboration — applied AI, LLM systems and automation." width="840"></picture>
-
 <div align="center">
-
-<br>
-
-<a href="https://linkedin.com/in/hamdulhaq/"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/buttons/linkedin-dark.svg"><source media="(prefers-color-scheme: light)" srcset="assets/buttons/linkedin-light.svg"><img src="assets/buttons/linkedin-dark.svg" alt="LinkedIn"></picture></a>&nbsp;
-<a href="https://github.com/hamdulhaq27"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/buttons/github-dark.svg"><source media="(prefers-color-scheme: light)" srcset="assets/buttons/github-light.svg"><img src="assets/buttons/github-dark.svg" alt="GitHub"></picture></a>
-
-<br><br>
 
 <sub>Machine Learning · NLP · Computer Vision · MLOps · Agentic AI</sub>
 

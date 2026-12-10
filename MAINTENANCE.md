@@ -38,7 +38,8 @@ Template macros: `[[pic:path|alt|width]]`, `[[btn:name|url|label]]`, `[[ext:key|
 ## Not included (by request)
 
 No GitHub Actions, no contribution snake, no GitHub analytics, no journey timeline,
-no "Currently exploring" section and no project illustrations. Nothing in this repo needs secrets or extra
+no "Currently exploring" section, no project illustrations, and no Process or Connect
+sections (their assets in `process/` and `decorations/section-06|07`, `connect` are kept but unused). Nothing in this repo needs secrets or extra
 repository permissions.
 
 ## Licences

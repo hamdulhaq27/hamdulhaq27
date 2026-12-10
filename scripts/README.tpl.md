@@ -32,7 +32,7 @@
 
 [[pic:capabilities/ml|01 AI and ML — Models that predict and detect|400]]
 
-Deep-learning and classical ML models for intrusion detection, classification, segmentation and prediction.
+Deep learning and classical ML for detection, classification and prediction.
 
 <code>TensorFlow</code> <code>PyTorch</code> <code>scikit-learn</code> <code>SHAP</code>
 
@@ -41,7 +41,7 @@ Deep-learning and classical ML models for intrusion detection, classification, s
 
 [[pic:capabilities/llm|02 LLM apps — Assistants, RAG and tool use|400]]
 
-LLM assistants with conversational state, retrieval, tool calling, local inference and voice interfaces.
+Assistants with retrieval, tool calling, local inference and voice.
 
 <code>Ollama</code> <code>Qwen</code> <code>Chroma</code> <code>LangChain</code>
 
@@ -52,7 +52,7 @@ LLM assistants with conversational state, retrieval, tool calling, local inferen
 
 [[pic:capabilities/automation|03 Automation — Pipelines that run themselves|400]]
 
-Scheduled and queue-based workflows for scraping, enrichment, data processing and outreach.
+Scheduled, queue-based pipelines for scraping, enrichment and outreach.
 
 <code>Celery</code> <code>Redis</code> <code>Apify</code> <code>GitHub Actions</code>
 
@@ -61,7 +61,7 @@ Scheduled and queue-based workflows for scraping, enrichment, data processing an
 
 [[pic:capabilities/backend|04 Backend — APIs, queues and streaming|400]]
 
-Backend services with REST APIs, asynchronous workers, WebSocket streaming and database integrations.
+REST APIs, async workers and WebSocket streaming.
 
 <code>Python</code> <code>FastAPI</code> <code>Docker</code> <code>WebSockets</code>
 
@@ -88,24 +88,7 @@ Backend services with REST APIs, asynchronous workers, WebSocket streaming and d
 
 <br>
 
-[[pic:decorations/section-06|06 — Process: Engineering process|840]]
-
-[[pic:process/engineering-workflow|Engineering workflow: Understand → Architect → Build → Integrate → Test and Optimize → Deploy.|840]]
-
-<br>
-
-[[pic:decorations/section-07|07 — Connect|840]]
-
-[[pic:decorations/connect|Open to collaboration — applied AI, LLM systems and automation.|840]]
-
 <div align="center">
-
-<br>
-
-[[btn:linkedin|https://linkedin.com/in/hamdulhaq/|LinkedIn]]&nbsp;
-[[btn:github|https://github.com/hamdulhaq27|GitHub]]
-
-<br><br>
 
 <sub>Machine Learning · NLP · Computer Vision · MLOps · Agentic AI</sub>
 
