@@ -42,13 +42,7 @@
 
 <br>
 
-<picture><source media="(prefers-color-scheme: dark)" srcset="assets/decorations/section-06-dark.svg"><source media="(prefers-color-scheme: light)" srcset="assets/decorations/section-06-light.svg"><img src="assets/decorations/section-06-dark.svg" alt="06 — Process: Engineering process" width="840"></picture>
-
-<picture><source media="(prefers-color-scheme: dark)" srcset="assets/process/engineering-workflow-dark.svg"><source media="(prefers-color-scheme: light)" srcset="assets/process/engineering-workflow-light.svg"><img src="assets/process/engineering-workflow-dark.svg" alt="Engineering workflow: Understand → Architect → Build → Integrate → Test and Optimize → Deploy." width="840"></picture>
-
-<br>
-
-<picture><source media="(prefers-color-scheme: dark)" srcset="assets/decorations/section-07-dark.svg"><source media="(prefers-color-scheme: light)" srcset="assets/decorations/section-07-light.svg"><img src="assets/decorations/section-07-dark.svg" alt="07 — Let's connect" width="840"></picture>
+<picture><source media="(prefers-color-scheme: dark)" srcset="assets/decorations/section-06-dark.svg"><source media="(prefers-color-scheme: light)" srcset="assets/decorations/section-06-light.svg"><img src="assets/decorations/section-06-dark.svg" alt="06 — Let's connect" width="840"></picture>
 
 <picture><source media="(prefers-color-scheme: dark)" srcset="assets/decorations/connect-dark.svg"><source media="(prefers-color-scheme: light)" srcset="assets/decorations/connect-light.svg"><img src="assets/decorations/connect-dark.svg" alt="Let's build something useful — open to collaboration on applied AI, LLM systems and automation." width="840"></picture>
 

@@ -121,8 +121,7 @@ SECTIONS = [
     ("03", "Capabilities", "What I build"),
     ("04", "Stack", "Tech stack"),
     ("05", "Projects", "Featured projects"),
-    ("06", "Process", "Engineering process"),
-    ("07", "Connect", "Let's connect"),
+    ("06", "Connect", "Let's connect"),
 ]
 
 

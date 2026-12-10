@@ -446,7 +446,6 @@ def languages(th):
 
 
 def build_rest(both):
-    both(process)
     for i, (t, items) in enumerate(README_STACK, 1):  # rows shown in the README
         both(stack_row, i, t, items)
     both(connect)
