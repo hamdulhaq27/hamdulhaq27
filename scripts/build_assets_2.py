@@ -135,6 +135,12 @@ STACK = [
     ("Databases & vector stores", ["redis", "sqlite", "#Chroma"]),
     ("Frontend, DevOps & tools", ["docker", "git", "react", "vite", "tailwindcss", "vercel", "render", "googlecolab"]),
 ]
+# Rows shown in the README (max 8 tiles per row), numbered in display order.
+README_STACK = [
+    STACK[0],
+    STACK[1],
+    ("Backend, frontend & DevOps", ["fastapi", "#WS", "celery", "docker", "git", "react", "tailwindcss", "vercel"]),
+]
 NAMES = {"qwen": "Qwen", "cplusplus": "C++", "scikitlearn": "scikit-learn", "huggingface": "HuggingFace", "googlesheets": "Sheets API",
          "gmail": "SMTP", "githubactions": "Actions", "tailwindcss": "Tailwind", "googlecolab": "Colab",
          "#WS": "WebSockets", "#REST": "REST", "#SBERT": "SBERT", "#BS4": "BS4", "#Whisper": "Whisper",
@@ -441,7 +447,6 @@ def languages(th):
 
 def build_rest(both):
     both(process)
-    for i, (t, items) in enumerate(STACK, 1):
-        if i in (1, 2, 4, 7):  # rows shown in the README
-            both(stack_row, i, t, items)
+    for i, (t, items) in enumerate(README_STACK, 1):  # rows shown in the README
+        both(stack_row, i, t, items)
     both(connect)

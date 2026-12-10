@@ -8,7 +8,7 @@ assets/
   hero/                   animated hero + typewriter (SMIL, no JS)
   decorations/            section headers (02–07) and closing panel
   capabilities/           compact "What I build" strip (strip-*.svg); old card heads unused
-  stack/                  four tech-stack rows
+  stack/                  three tech-stack rows (README_STACK in build_assets_2.py)
   process/                six-stage engineering workflow
   buttons/                LinkedIn and GitHub buttons
 scripts/                  generator (Python) + font subsets source (OFL)

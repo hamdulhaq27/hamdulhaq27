@@ -33,9 +33,8 @@
 [[pic:decorations/section-04|04 — Stack: Tech stack|840]]
 
 [[pic:stack/01-languages|Languages: Python, TypeScript, JavaScript, C++, C#|840]]
-[[pic:stack/02-ai|AI and LLMs: PyTorch, TensorFlow, scikit-learn, Hugging Face, LangChain, Ollama, Qwen, Chroma, OpenCV|840]]
-[[pic:stack/04-backend|Backend: FastAPI, REST, WebSockets, Celery, Redis, SQLite|840]]
-[[pic:stack/07-frontend|Tools: Docker, Git, React, Vite, Tailwind, Selenium, Apify, GitHub Actions, Vercel, Render|840]]
+[[pic:stack/02-ai|AI and machine learning: PyTorch, TensorFlow, Keras, scikit-learn, pandas, NumPy, OpenCV, SHAP|840]]
+[[pic:stack/03-backend|Backend, frontend and DevOps: FastAPI, WebSockets, Celery, Docker, Git, React, Tailwind, Vercel|840]]
 
 <br>
 

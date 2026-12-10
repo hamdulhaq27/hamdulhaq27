@@ -33,9 +33,8 @@
 <picture><source media="(prefers-color-scheme: dark)" srcset="assets/decorations/section-04-dark.svg"><source media="(prefers-color-scheme: light)" srcset="assets/decorations/section-04-light.svg"><img src="assets/decorations/section-04-dark.svg" alt="04 — Stack: Tech stack" width="840"></picture>
 
 <picture><source media="(prefers-color-scheme: dark)" srcset="assets/stack/01-languages-dark.svg"><source media="(prefers-color-scheme: light)" srcset="assets/stack/01-languages-light.svg"><img src="assets/stack/01-languages-dark.svg" alt="Languages: Python, TypeScript, JavaScript, C++, C#" width="840"></picture>
-<picture><source media="(prefers-color-scheme: dark)" srcset="assets/stack/02-ai-dark.svg"><source media="(prefers-color-scheme: light)" srcset="assets/stack/02-ai-light.svg"><img src="assets/stack/02-ai-dark.svg" alt="AI and LLMs: PyTorch, TensorFlow, scikit-learn, Hugging Face, LangChain, Ollama, Qwen, Chroma, OpenCV" width="840"></picture>
-<picture><source media="(prefers-color-scheme: dark)" srcset="assets/stack/04-backend-dark.svg"><source media="(prefers-color-scheme: light)" srcset="assets/stack/04-backend-light.svg"><img src="assets/stack/04-backend-dark.svg" alt="Backend: FastAPI, REST, WebSockets, Celery, Redis, SQLite" width="840"></picture>
-<picture><source media="(prefers-color-scheme: dark)" srcset="assets/stack/07-frontend-dark.svg"><source media="(prefers-color-scheme: light)" srcset="assets/stack/07-frontend-light.svg"><img src="assets/stack/07-frontend-dark.svg" alt="Tools: Docker, Git, React, Vite, Tailwind, Selenium, Apify, GitHub Actions, Vercel, Render" width="840"></picture>
+<picture><source media="(prefers-color-scheme: dark)" srcset="assets/stack/02-ai-dark.svg"><source media="(prefers-color-scheme: light)" srcset="assets/stack/02-ai-light.svg"><img src="assets/stack/02-ai-dark.svg" alt="AI and machine learning: PyTorch, TensorFlow, Keras, scikit-learn, pandas, NumPy, OpenCV, SHAP" width="840"></picture>
+<picture><source media="(prefers-color-scheme: dark)" srcset="assets/stack/03-backend-dark.svg"><source media="(prefers-color-scheme: light)" srcset="assets/stack/03-backend-light.svg"><img src="assets/stack/03-backend-dark.svg" alt="Backend, frontend and DevOps: FastAPI, WebSockets, Celery, Docker, Git, React, Tailwind, Vercel" width="840"></picture>
 
 <br>
 
