@@ -7,7 +7,7 @@ README.md                 generated from scripts/README.tpl.md
 assets/
   hero/                   animated hero + typewriter (SMIL, no JS)
   decorations/            section headers (02–07) and closing panel
-  capabilities/           card headers for "What I build"
+  capabilities/           compact "What I build" strip (strip-*.svg); old card heads unused
   stack/                  four tech-stack rows
   process/                six-stage engineering workflow
   buttons/                LinkedIn and GitHub buttons

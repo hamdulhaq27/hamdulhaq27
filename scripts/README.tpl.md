@@ -26,48 +26,7 @@
 
 [[pic:decorations/section-03|03 — Capabilities: What I build|840]]
 
-<table>
-<tr>
-<td width="50%" valign="top">
-
-[[pic:capabilities/ml|01 AI and ML — Models that predict and detect|400]]
-
-Deep learning and classical ML for detection, classification and prediction.
-
-<code>TensorFlow</code> <code>PyTorch</code> <code>scikit-learn</code> <code>SHAP</code>
-
-</td>
-<td width="50%" valign="top">
-
-[[pic:capabilities/llm|02 LLM apps — Assistants, RAG and tool use|400]]
-
-Assistants with retrieval, tool calling, local inference and voice.
-
-<code>Ollama</code> <code>Qwen</code> <code>Chroma</code> <code>LangChain</code>
-
-</td>
-</tr>
-<tr>
-<td width="50%" valign="top">
-
-[[pic:capabilities/automation|03 Automation — Pipelines that run themselves|400]]
-
-Scheduled, queue-based pipelines for scraping, enrichment and outreach.
-
-<code>Celery</code> <code>Redis</code> <code>Apify</code> <code>GitHub Actions</code>
-
-</td>
-<td width="50%" valign="top">
-
-[[pic:capabilities/backend|04 Backend — APIs, queues and streaming|400]]
-
-REST APIs, async workers and WebSocket streaming.
-
-<code>Python</code> <code>FastAPI</code> <code>Docker</code> <code>WebSockets</code>
-
-</td>
-</tr>
-</table>
+[[pic:capabilities/strip|What I build: AI & ML (TensorFlow, PyTorch), LLM apps (RAG, Ollama, Chroma), Automation (Celery, Redis, Apify), Backend (FastAPI, Docker, WebSockets)|840]]
 
 <br>
 

@@ -228,6 +228,36 @@ def divider(th):
     s.save(f"{A}/decorations/divider-{th}.svg")
 
 
+# ------------------------------------------------------ compact capability strip
+STRIP = [
+    ("01", "AI & ML", "TensorFlow · PyTorch", "ml"),
+    ("02", "LLM apps", "RAG · Ollama · Chroma", "llm"),
+    ("03", "Automation", "Celery · Redis · Apify", "automation"),
+    ("04", "Backend", "FastAPI · Docker · WS", "backend"),
+]
+
+
+def cap_strip(th):
+    gap = 12
+    tw = (W - 3 * gap) / 4
+    H = 96
+    s = SVG(W, H, th, "What I build: AI & ML, LLM apps, Automation, Backend",
+            "; ".join(f"{t} — {sub}" for _, t, sub, _ in STRIP))
+    D = 6.0
+    for i, (num, title, sub, ic) in enumerate(STRIP):
+        x = round(i * (tw + gap), 1)
+        s.rect(x + .5, .5, tw - 1, H - 1, rx=12, fill="bg", stroke="border")
+        s.add(f'<rect x="{x + .5}" y="0.5" width="{tw - 1:.1f}" height="{H - 1}" rx="12" fill="none" stroke="{s.c("blue")}" stroke-width="1.3" opacity="0">'
+              f'<animate attributeName="opacity" values="0;1;0;0" keyTimes="0;0.12;0.3;1" dur="{D}s" begin="{i * D / 4:.2f}s" repeatCount="indefinite"/></rect>')
+        s.rect(x + 16.5, 16.5, 36, 36, rx=9, fill="surface", stroke="border")
+        s.add(f'<g>{icon(ic, x + 25, 25, 19, s.c("blue"))}<animateTransform attributeName="transform" type="translate" '
+              f'values="0 0;0 -2;0 0;0 0" keyTimes="0;0.12;0.3;1" dur="{D}s" begin="{i * D / 4:.2f}s" repeatCount="indefinite"/></g>')
+        s.text(x + 64, 30, num, fam="mono", size=10.5, weight=500, fill="cyan", ls=1.6)
+        s.text(x + 64, 48, title, size=16, weight=600, ls=-0.2)
+        s.text(x + 16, 76, sub, fam="mono", size=10.5, fill="muted")
+    s.save(f"{A}/capabilities/strip-{th}.svg")
+
+
 if __name__ == "__main__":
     from build_assets_2 import build_rest
     both(hero)
@@ -237,5 +267,6 @@ if __name__ == "__main__":
         both(card_head, "capabilities", name, num, label, title, ic)
     for name, label, ic in [("linkedin", "LinkedIn", "linkedin"), ("github", "GitHub", "github")]:
         both(button, name, label, ic)
+    both(cap_strip)
     build_rest(both)
     print("assets written to", A)
